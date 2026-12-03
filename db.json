@@ -1,0 +1,109 @@
+{
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Teclado Mecânico Keychron K2 Pro RGB",
+      "descricao": "Teclado mecânico sem fio 75% com switches Brown hot-swappable, compatível com macOS e Windows, retroiluminação RGB e keycaps PBT double-shot.",
+      "preco": 689.90,
+      "imagem": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=800&q=80",
+      "estoque": 2,
+      "categoria": "Teclados"
+    },
+    {
+      "id": 2,
+      "nome": "Mouse Gamer Sem Fio Logitech G Pro X Superlight",
+      "descricao": "Mouse ultraleve de 63g com sensor HERO 25K, tecnologia sem fio Lightspeed de baixa latência e pés de PTFE sem aditivos para deslize suave.",
+      "preco": 799.00,
+      "imagem": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?auto=format&fit=crop&w=800&q=80",
+      "estoque": 0,
+      "categoria": "Mouses"
+    },
+    {
+      "id": 3,
+      "nome": "Monitor Gamer LG UltraGear 27\" QHD 165Hz",
+      "descricao": "Painel IPS de 27 polegadas com resolução QHD (2560x1440), taxa de atualização de 165Hz, tempo de resposta 1ms GtG e suporte a FreeSync Premium.",
+      "preco": 1899.90,
+      "imagem": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=800&q=80",
+      "estoque": 1,
+      "categoria": "Monitores"
+    },
+    {
+      "id": 4,
+      "nome": "Headset HyperX Cloud Alpha Wireless",
+      "descricao": "Headset gamer sem fio com até 300 horas de bateria, drivers de câmara dupla de 50mm, áudio espacial DTS e microfone removível com cancelamento de ruído.",
+      "preco": 949.50,
+      "imagem": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80",
+      "estoque": 8,
+      "categoria": "Áudio"
+    },
+    {
+      "id": 5,
+      "nome": "Webcam Logitech Brio 4K Pro Stream",
+      "descricao": "Webcam Ultra HD 4K com HDR, correção automática de luz RightLight 3, microfones duplos omnidirecionais e suporte para Windows Hello.",
+      "preco": 1099.00,
+      "imagem": "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?auto=format&fit=crop&w=800&q=80",
+      "estoque": 5,
+      "categoria": "Acessórios"
+    },
+    {
+      "id": 6,
+      "nome": "Mouse Ergonômico Logitech MX Master 3S",
+      "descricao": "Mouse de produtividade com rolagem eletromagnética MagSpeed, cliques silenciosos, sensor Darkfield de 8000 DPI que funciona até em vidro e conexão Multi-Device.",
+      "preco": 629.90,
+      "imagem": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?auto=format&fit=crop&w=800&q=80",
+      "estoque": 12,
+      "categoria": "Mouses"
+    },
+    {
+      "id": 7,
+      "nome": "Teclado Compacto Redragon Kumara Switch Red",
+      "descricao": "Teclado mecânico TKL compacto com switches lineares silenciosos, construção reforçada em metal e ABS e iluminação LED personalizável.",
+      "preco": 249.90,
+      "imagem": "https://images.unsplash.com/photo-1595225476474-87563907a212?auto=format&fit=crop&w=800&q=80",
+      "estoque": 15,
+      "categoria": "Teclados"
+    },
+    {
+      "id": 8,
+      "nome": "Microfone Condensador USB Fifine AmpliGame",
+      "descricao": "Microfone cardioide plug-and-play via USB-C para podcasts, aulas e streaming, com botão de mute por toque, filtro pop e tripé articulado.",
+      "preco": 329.00,
+      "imagem": "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=800&q=80",
+      "estoque": 7,
+      "categoria": "Áudio"
+    },
+    {
+      "id": 9,
+      "nome": "Monitor Dell UltraSharp 27\" 4K USB-C Hub",
+      "descricao": "Monitor profissional 4K UHD com cobertura de 98% DCI-P3, hub USB-C com carregamento de até 90W e ajuste ergonômico completo de altura e pivô.",
+      "preco": 3299.00,
+      "imagem": "https://images.unsplash.com/photo-1547119957-637f8679db1e?auto=format&fit=crop&w=800&q=80",
+      "estoque": 4,
+      "categoria": "Monitores"
+    },
+    {
+      "id": 10,
+      "nome": "Hub USB-C Anker 7 em 1 HDMI 4K e Ethernet",
+      "descricao": "Adaptador multifuncional em alumínio com saída HDMI 4K@60Hz, porta Gigabit Ethernet, leitor de cartões SD/microSD, duas portas USB 3.0 e Power Delivery 100W.",
+      "preco": 289.90,
+      "imagem": "https://images.unsplash.com/photo-1625842268584-8f3296236761?auto=format&fit=crop&w=800&q=80",
+      "estoque": 20,
+      "categoria": "Acessórios"
+    }
+  ],
+  "usuarios": [
+    {
+      "id": 1,
+      "nome": "Adalício Jr.",
+      "email": "aluno@ulbra.br",
+      "senha": "123456"
+    },
+    {
+      "id": 2,
+      "nome": "Administrador TechStore",
+      "email": "admin@techstore.com",
+      "senha": "123456"
+    }
+  ],
+  "pedidos": []
+}
