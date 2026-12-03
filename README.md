@@ -5,6 +5,7 @@
 > **Disciplina:** Aplicações Frontend  
 > **Instituição:** Universidade Luterana do Brasil (ULBRA – Campus Torres)  
 > **Professor:** Juliano Ramos Matos  
+> **Aluno:** Adalicio Jr
 > **Formato:** Individual (implementação completa incluindo regras de estoque, edição e funcionalidades opcionais)
 
 ---
@@ -229,29 +230,52 @@ Este projeto contou com o auxílio de assistente de inteligência artificial (**
 
 ## 9. Capturas de Tela Obrigatórias
 
-> **Nota:** Insira as capturas de tela na pasta `docs/screenshots/` após executar o projeto localmente (`npm run server` e `npm run dev`) para que apareçam renderizadas na ordem abaixo:
+> **Nota:** Salve as capturas de tela com os nomes exatos abaixo na pasta `docs/screenshots/` após executar o projeto localmente (`npm run server` e `npm run dev`) para que todas apareçam renderizadas no corpo do documento:
 
-1. **Home com a listagem de produtos, incluindo um produto esgotado** (`docs/screenshots/01-home-listagem.png`)  
-   *Demonstra o grid responsivo da loja, paginação, filtros e o selo **Esgotado** no produto com estoque zero.*
-2. **Home em tela de celular (~375px)** (`docs/screenshots/02-home-mobile.png`)  
-   *Demonstra a adaptação responsiva do cabeçalho, filtros e cards em largura mobile.*
-3. **Detalhes de um produto** (`docs/screenshots/03-detalhes-produto.png`)  
-   *Demonstra a rota `/produto/:id` com imagem, descrição completa, estoque disponível e botão de adicionar ao carrinho.*
-4. **Cadastro com o formulário preenchido corretamente** (`docs/screenshots/04-cadastro-valido.png`)  
-   *Demonstra a rota protegida `/cadastro` com todos os campos válidos e pré-visualização da imagem.*
-5. **Cadastro com erros de validação exibidos** (`docs/screenshots/05-cadastro-erros.png`)  
-   *Demonstra o bloqueio de envio, mensagens abaixo de cada campo inválido e foco no primeiro erro via `useRef`.*
-6. **Edição de um produto existente** (`docs/screenshots/06-edicao-produto.png`)  
-   *Demonstra a rota `/editar/:id` reaproveitando o `ProductForm` preenchido com os dados do item.*
-7. **Confirmação de exclusão de um produto** (`docs/screenshots/07-confirmacao-exclusao.png`)  
-   *Demonstra o modal de confirmação antes do envio da requisição `DELETE`.*
-8. **Carrinho com itens adicionados** (`docs/screenshots/08-carrinho-itens.png`)  
-   *Demonstra a rota `/carrinho` com preço unitário, quantidade, subtotal, estoque máximo e total geral.*
-9. **Carrinho com a mensagem de estoque máximo atingido** (`docs/screenshots/09-carrinho-estoque-maximo.png`)  
-   *Demonstra a regra de bloqueio ao atingir a quantidade máxima disponível em estoque.*
-10. **Estado de erro da API (JSON Server desligado)** (`docs/screenshots/10-erro-api.png`)  
-    *Demonstra o feedback amigável de erro de comunicação com botão **Tentar novamente**.*
-11. **Página 404** (`docs/screenshots/11-pagina-404.png`)  
-    *Demonstra a rota coringa `*` para endereços inexistentes com link de retorno para a Home.*
-12. **Login e cabeçalho com o usuário logado** (`docs/screenshots/12-login-usuario.png`)  
-    *Demonstra a autenticação contra `/usuarios`, exibição do nome no cabeçalho e botão **Logout**.*
+### 1. Home com a listagem de produtos, incluindo um produto esgotado
+*Demonstra o grid responsivo da loja, paginação, busca, filtros e o selo **Esgotado** no produto com estoque zero.*
+![Home com a listagem de produtos e selo Esgotado](docs/screenshots/01-home-listagem.png)
+
+### 2. Home em tela de celular (~375px)
+*Demonstra a adaptação responsiva do cabeçalho, menu mobile, filtros e cards em largura de celular.*
+![Home em tela de celular](docs/screenshots/02-home-mobile.png)
+
+### 3. Detalhes de um produto
+*Demonstra a rota `/produto/:id` com imagem, descrição completa, estoque disponível e botão de adicionar ao carrinho.*
+![Detalhes de um produto](docs/screenshots/03-detalhes-produto.png)
+
+### 4. Cadastro com o formulário preenchido corretamente
+*Demonstra a rota protegida `/cadastro` com todos os campos válidos e pré-visualização da imagem.*
+![Cadastro com o formulário preenchido corretamente](docs/screenshots/04-cadastro-valido.png)
+
+### 5. Cadastro com erros de validação exibidos
+*Demonstra o bloqueio de envio, mensagens abaixo de cada campo inválido e foco no primeiro erro via `useRef`.*
+![Cadastro com erros de validação exibidos](docs/screenshots/05-cadastro-erros.png)
+
+### 6. Edição de um produto existente
+*Demonstra a rota `/editar/:id` reaproveitando o `ProductForm` preenchido com os dados do item.*
+![Edição de um produto existente](docs/screenshots/06-edicao-produto.png)
+
+### 7. Confirmação de exclusão de um produto
+*Demonstra o modal acessível de confirmação antes do envio da requisição `DELETE`.*
+![Confirmação de exclusão de um produto](docs/screenshots/07-confirmacao-exclusao.png)
+
+### 8. Carrinho com itens adicionados
+*Demonstra a rota `/carrinho` com preço unitário, quantidade, subtotal, estoque máximo e total geral.*
+![Carrinho com itens adicionados](docs/screenshots/08-carrinho-itens.png)
+
+### 9. Carrinho com a mensagem de estoque máximo atingido
+*Demonstra a regra de bloqueio ao atingir a quantidade máxima disponível em estoque.*
+![Carrinho com mensagem de estoque máximo atingido](docs/screenshots/09-carrinho-estoque-maximo.png)
+
+### 10. Estado de erro da API (JSON Server desligado)
+*Demonstra o feedback amigável de erro de comunicação com botão **Tentar novamente**.*
+![Estado de erro da API com JSON Server desligado](docs/screenshots/10-erro-api.png)
+
+### 11. Página 404
+*Demonstra a rota coringa `*` para endereços inexistentes com link de retorno para a Home.*
+![Página 404 para rota inexistente](docs/screenshots/11-pagina-404.png)
+
+### 12. Login e cabeçalho com o usuário logado
+*Demonstra a autenticação contra `/usuarios`, exibição do nome no cabeçalho e botão **Logout**.*
+![Login e cabeçalho com usuário logado](docs/screenshots/12-login-usuario.png)
