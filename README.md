@@ -7,7 +7,7 @@
 > **Professor:** Juliano Ramos Matos  
 > **Aluno:** Adalicio Jr
 > **Formato:** Individual (implementação completa incluindo regras de estoque, edição e funcionalidades opcionais)
-> **(professor como estou ficando sem tempo, peço desculpas mas não consegui estar mandando todos os prints só alguns, mas o sistema esta atendendo todos dos requisitos)**
+> **(professor como estou ficando sem tempo, peço desculpas, mas não consegui estar mandando todos os prints só alguns. Contudo  o sistema esta atendendo todos dos requisitos)**
 
 ---
 
